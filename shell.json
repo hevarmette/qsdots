@@ -2,8 +2,8 @@
     "general": {
         "idle": {
             "timeouts": [
-                { "timeout": 300, "idleAction": "dpms off", "returnAction": "dpms on" },
-                { "timeout": 600, "idleAction": ["systemctl", "suspend"] }
+                { "timeout": 3000, "idleAction": "dpms off", "returnAction": "dpms on" },
+                { "timeout": 6000, "idleAction": ["systemctl", "suspend"] }
             ]
         }
     }

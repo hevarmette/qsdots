@@ -1,0 +1,83 @@
+
+===== Running quickshell processes =====
+2255 qs -c caelestia_heath
+
+===== CAELESTIA_* / XDG_DATA_DIRS in running qs environment =====
+--- pid 2255 ---
+CAELESTIA_CONFIG_DIR=/home/heath/.config/caelestia_heath
+CAELESTIA_STATE_DIR=/home/heath/.local/state/caelestia_heath
+CAELESTIA_CACHE_DIR=/home/heath/.cache/caelestia_heath
+CAELESTIA_DATA_DIR=/home/heath/.local/share/caelestia_heath
+XDG_DATA_DIRS=/home/heath/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share
+
+===== Other idle/lock daemons and caelestia services =====
+hypridle not running
+no caelestia user units
+
+===== Config file (shell.json) =====
+-rw-r--r-- 1 heath heath 11922 Dec  7 17:59 /home/heath/.config/caelestia_heath/shell.json
+{
+  "lockBeforeSleep": true,
+  "inhibitWhenAudio": true,
+  "timeouts": [
+    {
+      "idleAction": "lock",
+      "timeout": 6001
+    },
+    {
+      "idleAction": "dpms off",
+      "returnAction": "dpms on",
+      "timeout": 6060
+    }
+  ]
+}
+
+===== Wallpaper state =====
+total 20
+drwxr-xr-x 1 heath heath    62 Dec  7 18:10 .
+drwx------ 1 heath heath   232 Dec  6 19:16 ..
+-rw-r--r-- 1 heath heath 12288 Dec  6 17:56 apps.sqlite
+-rw-r--r-- 1 heath heath     2 Dec  6 17:55 notifs.json
+lrwxrwxrwx 1 heath heath    44 Dec  7 18:10 wallpaper -> /home/heath/.local/state/caelestia/wallpaper
+lrwxrwxrwx 1 heath heath 44 Dec  7 18:10 /home/heath/.local/state/caelestia_heath/wallpaper -> /home/heath/.local/state/caelestia/wallpaper
+path.txt (heath): /home/heath/dotfiles/wallpapers/Pictures/wallpaper/red_mountains.jpg
+path.txt (stock): /home/heath/dotfiles/wallpapers/Pictures/wallpaper/red_mountains.jpg
+-rw-r--r-- 1 heath heath 173219 Jun 27 15:32 /home/heath/dotfiles/wallpapers/Pictures/wallpaper/red_mountains.jpg
+/home/heath/.local/state/caelestia/wallpaper/path.txt
+
+===== Colour scheme state =====
+ls: cannot access '/home/heath/.local/state/caelestia_heath/scheme.json': No such file or directory
+-rw------- 1 heath heath 2860 Dec  7 18:10 /home/heath/.local/state/caelestia/scheme.json
+
+===== Launcher prerequisites =====
+XDG_DATA_DIRS (this shell): /home/heath/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share
+/usr/bin/app2unit
+/usr/bin/caelestia
+-rw-r--r-- 1 heath heath 12288 Dec  6 17:56 /home/heath/.local/state/caelestia_heath/apps.sqlite
+.desktop files in /usr/share/applications: 61
+
+===== Quickshell log (config/desktop/error lines) =====
+[32m  INFO[0m: Launching config: "/home/heath/.config/quickshell/caelestia_heath/shell.qml"
+[33m  WARN[97m caelestia.internal.cim[0m: sha256sum: failed to open "/home/heath/.face"
+[33m  WARN[97m scene[0m: [-1:-1]: 
+[33m  WARN[97m scene[0m: @modules/launcher/services/Apps.qml[71:5]: Required property favouriteApps was not initialized
+[33m  WARN[0m: QQmlComponent: Component destroyed while completion pending
+[33m  WARN[97m caelestia.internal.cim[0m: sha256sum: failed to open "/home/heath/.face"
+[33m  WARN[97m scene[0m: [-1:-1]: 
+[33m  WARN[97m scene[0m: @modules/launcher/services/Apps.qml[71:5]: Required property favouriteApps was not initialized
+[33m  WARN[0m: QQmlComponent: Component destroyed while completion pending
+[33m  WARN[97m scene[0m: [-1:-1]: 
+[33m  WARN[97m scene[0m: @modules/launcher/services/Apps.qml[71:5]: Required property favouriteApps was not initialized
+[33m  WARN[0m: QQmlComponent: Component destroyed while completion pending
+[33m  WARN[97m scene[0m: @modules/launcher/AppList.qml[75:-1]: TypeError: Property 'search' of object Error: Due to the preceding error(s), Singleton "Apps" could not be loaded. is not a function
+[33m  WARN[97m scene[0m: @modules/launcher/AppList.qml[75:-1]: Error: Due to the preceding error(s), Singleton "Apps" could not be loaded.
+[33m  WARN[97m quickshell.service.notifications[0m: Could not register notification server at org.freedesktop.Notifications, presumably because one is already registered.
+[33m  WARN[97m quickshell.service.notifications[0m: Registration will be attempted again if the active service is unregistered.
+[32m  INFO[0m: Configuration Loaded
+[33m  WARN[97m scene[0m: QML FileView at @services/Colours.qml[81:5]: Read of /home/heath/.local/state/caelestia_heath/scheme.json failed: File does not exist.
+[33m  WARN[97m caelestia.internal.cim[0m: createCache: failed to read "/home/heath/.face"
+[33m  WARN[97m caelestia.internal.cim[0m: createCache: failed to read "/home/heath/.face"
+[33m  WARN[97m scene[0m: QML CachingImage at @modules/dashboard/dash/User.qml[37:9]: Cannot open: file:///home/heath/.face
+[33m  WARN[97m scene[0m: QML CachingImage at @modules/dashboard/dash/User.qml[37:9]: Cannot open: file:///home/heath/.face
+
+===== Done =====
